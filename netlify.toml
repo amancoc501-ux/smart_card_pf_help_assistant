@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp smart_card_pf_help_assistant.index.html dist/index.html && cp google6fe345710b39e13b.html dist/"
+  publish = "dist"
